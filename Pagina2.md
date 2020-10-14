@@ -1,8 +1,9 @@
-Fer:
+# Tarees a fer
 1. Links
-2. Image
+2. Imatge
 3. Llista
 4. Tabla
+5. Titul
 
 Nº 172   | Nº 025  | Nº 026  | Nº 026 
 --- | --- | --- | ---
