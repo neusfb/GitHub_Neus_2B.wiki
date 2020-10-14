@@ -1,4 +1,4 @@
-# Tarees a fer
+# Tarees a fer:
 1. Links
 2. Imatge
 3. Llista
