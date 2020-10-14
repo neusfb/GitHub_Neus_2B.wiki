@@ -1,5 +1,5 @@
 Fer:
-[x]Links
-[x]Image
-[x]Llista
-[x]Tabla
+1. Links
+2. Image
+3. Llista
+4. Tabla
